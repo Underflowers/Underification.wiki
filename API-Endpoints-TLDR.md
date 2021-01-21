@@ -331,7 +331,7 @@ curl --location --request POST 'http://underification.lo/rules' \
 
 ##### Events
 
-**`POST`** `/rules`
+**`POST`** `/events`
 
 Something happened on the application which triggers one of the rules found in the gamification engine.
 
