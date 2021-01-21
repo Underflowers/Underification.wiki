@@ -208,9 +208,9 @@ curl --location --request GET "http://underification.lo/pointScales" \
 
 
 
-**`POST`** `/badges`
+**`POST`** `/pointScales`
 
-Create a new badge for a given application
+Create a new point scale for a given application
 
 **Header:**
 
@@ -223,9 +223,7 @@ Create a new badge for a given application
 
 | Parameter   | Type   | Description                       |
 | ----------- | ------ | --------------------------------- |
-| Name        | String | The name of the badge             |
-| Image       | String | A path the the image of the badge |
-| Description | String | A little description of the badge |
+| Name        | String | The name of the point scale       |
 
 **Responses:**
 
@@ -233,9 +231,7 @@ Create a new badge for a given application
 
 | Parameter   | Type   | Description                       |
 | ----------- | ------ | --------------------------------- |
-| Name        | String | The name of the badge             |
-| Image       | String | A path the the image of the badge |
-| Description | String | A little description of the badge |
+| Name        | String | The name of the point scale       |
 
 **`401`** Unauthorized
 
@@ -248,16 +244,12 @@ curl --location --request POST 'http://underification.lo/badges' \
 --header 'Content-Type: application/json' \
 --header 'X-API-KEY: vKlk1qRecW2w6JCPQE2UPyjSdFUCXbSkimGl3nPFHFgmVvLXp2' \
 --data-raw '{
-    "name": "Newbie",
-    "description": "Newly created account",
-    "image": "https://cdn4.iconfinder.com/data/icons/badges-9/66/47-512.png"
+    "name": "Reputation"
 }'
 
 # Response
 {
-    "name": "Newbie",
-    "image": "path/to/image.png",
-    "description": "Newly created account"
+    "name": "Reputation",
 }
 ```
 
