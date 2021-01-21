@@ -1,4 +1,4 @@
-We implemented all the features that has been asked for the project like :
+We implemented all the features that has been asked for the project like:
 
 - Use a token to authenticate a user on the API.
 - Registers an application within the gamification engine.
