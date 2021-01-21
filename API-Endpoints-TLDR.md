@@ -1,10 +1,3 @@
-Here's a tldr of the API documentation if you're too lazy to start it up. But know that you should be a shamed of yourself!
-
-<p align="center">
-    <img src="https://media.giphy.com/media/vX9WcCiWwUF7G/giphy.gif">
-</p>
-
-
 The API offers two access points, we could say that they correspond to a `backend` and a `frontend`. The first (i.e. the backend) is to let you (or your sysadmin) configure your application within the engine, and the second (i.e. the frontend) is what your application will be using to access the data stored by the engine or trigger events (little bit on that later).
 
 #### Backend
